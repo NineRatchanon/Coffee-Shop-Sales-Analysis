@@ -1,6 +1,16 @@
 # Coffee-Shop-Sales-Analysis
 Analyzing coffee shop sales using SQLite (CTEs, Window Functions) to uncover monthly MoM trends, top 3 products per store, peak hours, and store performance.
 
+## 📊 Dashboard Preview
+
+![Coffee Shop Sales Dashboard](dashboard.png)
+
+### Key Insights
+- **Total Revenue:** $700.78K across **149K** orders (Average Order Value: **$4.70**)
+- **Growth Trend:** Strong upward momentum from March ($99K) peaking in **June ($167K)**
+- **Peak Hours:** Highest order volume occurs during the morning rush between **8:00 AM – 10:00 AM** (peaking at 18.5K orders at 10:00 AM)
+- **Top Store:** **Hell's Kitchen** leads with $0.24M in revenue, closely followed by Astoria and Lower Manhattan ($0.23M each)
+- **Top Category:** **Coffee** drives the largest revenue share (38.65%), followed by **Tea** (28.03%) and **Bakery** (11.76%)
 
 ## 📌 Project Overview
 This project analyzes retail coffee shop sales data using **SQLite** to uncover actionable business insights regarding store performance, customer behavior, product popularity, and monthly revenue trends. 
