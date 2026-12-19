@@ -1,6 +1,12 @@
 WITH monthly_sales AS (
     SELECT 
-        CAST(SUBSTR(t.transaction_date, 1, INSTR(t.transaction_date, '/') - 1) AS INTEGER) AS sales_month,
+        CAST(
+            SUBSTR(
+                SUBSTR(t.transaction_date, INSTR(t.transaction_date, '/') + 1),
+                1,
+                INSTR(SUBSTR(t.transaction_date, INSTR(t.transaction_date, '/') + 1), '/') - 1
+            ) AS INTEGER
+        ) AS sales_month,
         ROUND(SUM(p.unit_price * t.transaction_qty), 2) AS totalSales
     FROM transactions t 
     JOIN products p USING(product_id)
